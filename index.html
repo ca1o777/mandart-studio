@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8N4GVZJDB7"></script>
 <script>
@@ -11,270 +12,619 @@
   gtag('config', 'G-8N4GVZJDB7');
 </script>
 <meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#241718">
 <title>Mandart Studio · Cílios &amp; Sobrancelhas em Taguatinga-DF</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Karla:wght@400;500;700&amp;display=swap" rel="stylesheet">
-  <style>
-    html{scroll-behavior:smooth}
-    body{margin:0;background:#F7F0EA;color:#2B1D1E;font-family:'Karla',sans-serif;line-height:1.6}
-    a{color:#8C5F52;text-decoration:none}
-    a:hover{color:#2B1D1E}
-    summary::-webkit-details-marker{display:none}
-    @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-    @media (max-width:760px){
-      .hero-inner{flex-direction:column;padding-top:40px !important;padding-bottom:40px !important}
-      .hero-foto-col{order:-1;width:100%}
-      .hero-foto-col > div{aspect-ratio:auto !important;height:50vh}
-      .hero-foto-col img{width:100%;height:100%;object-fit:cover}
-    }
-  </style>
 <meta name="description" content="Mandart Studio, by Amanda Lima: extensão de cílios e design de sobrancelhas em Taguatinga-DF, com visagismo personalizado e biossegurança. Agende pelo WhatsApp.">
+<link rel="canonical" href="https://ca1o777.github.io/mandart-studio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='16'%20fill='%23241718'/%3E%3Cg%20fill='none'%20stroke='%23e8c4bb'%20stroke-width='4'%20stroke-linecap='round'%3E%3Cpath%20d='M10%2025q22%2019%2044%200'/%3E%3Cpath%20d='M15%2030l-5%208M24%2034l-3%2010M32%2035.5v11M40%2034l3%2010M49%2030l5%208'/%3E%3C/g%3E%3C/svg%3E">
+
+<!-- Como o link aparece no WhatsApp, no Instagram e no Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Mandart Studio">
+<meta property="og:title" content="Mandart Studio · Cílios &amp; Sobrancelhas em Taguatinga-DF">
+<meta property="og:description" content="Extensão de cílios e design de sobrancelhas em Taguatinga Sul. Veja os resultados, os preços e agende pelo WhatsApp.">
+<meta property="og:url" content="https://ca1o777.github.io/mandart-studio/">
+<meta property="og:image" content="https://ca1o777.github.io/mandart-studio/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Close de olho com extensão de cílios e o nome Mandart Studio">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Dados do studio para o Google. Mudou horário ou telefone, mude aqui também -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Mandart Studio",
+  "description": "Extensão de cílios e design de sobrancelhas, by Amanda Lima.",
+  "url": "https://ca1o777.github.io/mandart-studio/",
+  "image": "https://ca1o777.github.io/mandart-studio/compartilhar.jpg",
+  "telephone": "+55 61 98407-0694",
+  "priceRange": "R$ 35 a R$ 210",
+  "address": { "@type": "PostalAddress", "addressLocality": "Taguatinga Sul, Brasília", "addressRegion": "DF", "addressCountry": "BR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:00", "closes": "19:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "19:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/mandartst.studio"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Karla:wght@400;500;700&amp;display=swap">
+<style>
+/* Cores, letras e medidas do Mandart Studio */
+:root{
+  --fundo:#f7f0ea;
+  --texto:#2b1d1e;
+  --texto-suave:#5c4a45;
+  --destaque:#8c5f52;
+  --realce:#e8c4bb;
+  --painel:#241718;
+  --texto-no-painel:#f7f0ea;
+  --texto-suave-no-painel:#c9b3ac;
+  --linha:#e3d3cc;
+  --whatsapp-botao:#15803f;
+  --preto:#0e0b0b;
+  --ouro:#debf8a;
+  --titulo:"Cormorant Garamond", Georgia, serif;
+  --letra:"Karla", "Helvetica Neue", Arial, sans-serif;
+  --margem:24px;
+  --respiro:66px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--texto);font:400 16px/1.55 var(--letra);overflow-x:clip}
+h1,h2,h3,p,ul,ol,blockquote,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+img,svg{display:block}
+h1,h2,h3{font-family:var(--titulo);font-weight:500;line-height:1;text-wrap:balance}
+h2{font-size:clamp(47px,12.6vw,92px);letter-spacing:-.018em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--destaque);outline-offset:3px}
+.fora{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sub{margin-top:14px;color:var(--texto-suave)}
+.chamada{color:var(--texto);font-weight:500}
+.frase{font:italic 400 20px/1.4 var(--titulo)}
+.link{display:inline-block;padding:10px 0;text-decoration-thickness:1px;text-underline-offset:5px}
+.botao{display:inline-block;padding:17px clamp(24px,8.2vw,32px);border-radius:999px;background:var(--whatsapp-botao);color:#fff;font:700 16px/1.1 var(--letra);text-align:center;text-decoration:none}
+.valor,.nota b,.horas{font-family:var(--titulo);font-weight:400;font-variant-numeric:lining-nums}
+
+/* Abertura: o retrato se funde ao painel, sem moldura */
+.abertura{isolation:isolate;background:var(--painel);color:var(--texto-no-painel)}
+.retrato{width:100%;height:300px;height:clamp(250px,100svh - 356px,470px);object-fit:cover;object-position:50% 4%;mix-blend-mode:lighten;-webkit-mask-image:linear-gradient(#000 64%,transparent calc(100% - 32px));mask-image:linear-gradient(#000 64%,transparent calc(100% - 32px))}
+.abertura-texto{position:relative;margin-top:-44px;padding:0 var(--margem) 20px}
+.abertura h1{font-size:clamp(45px,14.4vw,62px);letter-spacing:-.015em;white-space:nowrap}
+.abertura h1 em{color:var(--realce)}
+.abertura .frase{margin-top:4px;color:var(--texto-suave-no-painel)}
+.oferta{max-width:38ch;margin-top:12px;text-wrap:balance}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-top:18px}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;margin-top:14px;color:var(--texto-suave-no-painel);font-size:14px}
+
+/* Pálpebra: o painel fecha como o olho da marca, e volta aberto no fim da página */
+.palpebra{width:100%;height:auto;margin-top:-1px;fill:var(--painel);transform-origin:50% 0}
+.palpebra--larga{display:none}
+.palpebra--abre{margin:0 0 -1px;transform:scaleY(-1);transform-origin:50% 50%}
+.palpebra .fios{transform-origin:50% 0;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.palpebra.fechada .fios{transform:scaleY(.02)}
+
+/* Resultados: a foto toma a largura toda */
+.resultados{padding-top:22px}
+.resultados h2{font-size:clamp(64px,18.6vw,150px);line-height:.88}
+.resultados .cab{padding:0 var(--margem)}
+.resultados .sub{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px}
+.resultados .frase{color:var(--destaque)}
+.mosaico{margin-top:26px}
+.maior{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:52% 42%}
+.tira{display:flex;gap:4px;margin-top:4px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.tira::-webkit-scrollbar{display:none}
+.tira li{flex:0 0 62%;scroll-snap-align:center;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tira img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+/* Convite: quando a página para na tira, as fotos andam um pouco pro lado e voltam, uma vez só */
+.tira.espia img{animation:espia 1.1s ease-in-out}
+@keyframes espia{45%{transform:translateX(-24%)}}
+/* Setas da tira, só no celular: três cílios formam a seta, e o botão abre e fecha como um olho.
+   Ficam no alto da fatia da foto vizinha (19% da tela), longe dos olhos e do botão fixo.
+   O dedo passa por elas e cai na foto: o toque traz a foto cortada, e dá pra deslizar a partir dali */
+.setas{position:relative;z-index:1}
+.seta{position:absolute;top:4px;left:0;width:calc(19% - 4px);height:56px;margin:0;padding:0;border:0;background:none;pointer-events:none;transition:visibility .25s}
+.seta+.seta{left:auto;right:0}
+.seta svg{width:calc(100% - 6px);max-width:48px;margin:auto;border:1.5px solid var(--texto);border-radius:50%;background:var(--fundo);fill:var(--texto);transition:transform .25s ease}
+.seta:first-child{transform:scaleX(-1)}
+.seta.fechada{visibility:hidden}
+.seta.fechada svg{transform:scaleY(0)}
+.seta:focus-visible{outline:0}
+.seta:focus-visible svg{border:3px solid var(--fundo);background:var(--texto);fill:var(--fundo)}
+
+/* Avaliações: a fala é o título */
+.avaliacoes{padding:50px var(--margem) 46px;background:var(--realce)}
+.avaliacoes .cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}
+.avaliacoes h2{font-size:32px;letter-spacing:0}
+.avaliacoes blockquote{margin-top:28px;font:italic 400 clamp(38px,10.4vw,76px)/1.08 var(--titulo);letter-spacing:-.01em;text-indent:-.36em;text-wrap:balance}
+.autora{margin-top:18px}
+.nota{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:30px}
+.nota b{font-size:52px;line-height:1}
+.estrelas{letter-spacing:2px;line-height:1.3}
+.nota .link{margin-left:auto}
+
+/* Preços: tabela de salão, com pontinhos ligando o serviço ao valor */
+.precos{padding:var(--respiro) var(--margem)}
+.precos .cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px}
+.tabela{margin-top:32px}
+.tabela h3{margin-bottom:8px;color:var(--destaque);font-size:32px}
+.tabela li{display:grid;grid-template-columns:minmax(0,max-content) minmax(16px,1fr) max-content;align-items:baseline;column-gap:8px;padding:7px 0;break-inside:avoid}
+.servico{font-weight:500;font-size:17px;line-height:1.35}
+.tabela small{order:1;grid-column:1/-1;color:var(--destaque);font-size:13px;line-height:1.3}
+.pontos{border-bottom:2px dotted var(--realce);transform:translateY(-4px)}
+.tabela .valor{font-size:25px;line-height:1;white-space:nowrap}
+
+/* Curso: preto e dourado, o maior título da página */
+.curso{padding:74px var(--margem) 76px;background:var(--preto);color:#faf7f4}
+.curso h2{color:var(--ouro);font-size:clamp(74px,22.4vw,184px);line-height:.82;letter-spacing:-.025em}
+.curso h2 span{display:block}
+.curso .frase{margin-top:26px;font-size:24px}
+.curso .corpo,.inclui,.formatos p{color:#c9b3ac}
+.curso .corpo{max-width:46ch;margin-top:12px}
+.inclui{display:grid;grid-template-columns:auto 1fr;gap:5px 38px;margin-top:26px}
+.formatos{display:grid;grid-template-columns:auto 1fr;margin:38px 0 34px}
+.formatos div+div{margin-left:clamp(18px,6.6vw,26px);padding-left:clamp(18px,6.6vw,26px);border-left:1px solid rgba(222,191,138,.4)}
+.formatos h3{color:var(--ouro);font-size:27px;font-weight:400}
+.formatos .valor{margin-top:6px;color:#faf7f4;font-size:clamp(33px,15.4vw - 15px,72px);line-height:1;white-space:nowrap}
+.formatos p:last-child{margin-top:4px;font-size:15px}
+
+/* Visagismo: um olho grande, quatro estilos */
+.visagismo{padding-top:var(--respiro)}
+.visagismo .cab{padding:0 var(--margem)}
+.visagismo .sub+.sub{margin-top:4px;max-width:46ch}
+.olho{width:100%;height:auto;margin-top:30px}
+.estilos{border:0;padding:12px 12px var(--respiro)}
+.estilos label{position:relative;display:block;cursor:pointer}
+.linha{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:16px;height:100%;min-height:74px;padding:8px 12px;border-radius:14px;transition:background .2s ease}
+.linha svg{width:100%;height:auto;fill:var(--texto)}
+.linha strong{display:block;font:500 29px/1.05 var(--titulo)}
+.linha span span{color:var(--texto-suave);font-size:15px}
+input:checked+.linha{background:var(--realce)}
+input:checked+.linha span span{color:var(--texto)}
+input:focus-visible+.linha{outline:3px solid var(--destaque);outline-offset:2px}
+
+/* Higiene */
+.higiene{padding:var(--respiro) var(--margem);background:var(--painel);color:var(--texto-no-painel)}
+.higiene .sub{color:var(--texto-suave-no-painel)}
+.higiene .chamada{color:var(--texto-no-painel)}
+.higiene .sub+.sub{margin-top:4px;max-width:46ch}
+.higiene ul{display:grid;gap:26px;margin-top:36px}
+.higiene h3{color:var(--realce);font-size:29px;line-height:1.08}
+.higiene li p{margin-top:6px;color:var(--texto-suave-no-painel)}
+
+/* Como agendar: a ordem aparece no degrau */
+.agendar{padding:var(--respiro) var(--margem) 0}
+.agendar ol{display:grid;gap:28px;margin-top:34px}
+.agendar li:nth-child(2){margin-left:10%}
+.agendar li:nth-child(3){margin-left:20%}
+.agendar h3{color:var(--destaque);font-size:clamp(40px,10.8vw,60px)}
+.agendar li p{max-width:34ch;margin-top:8px;color:var(--texto-suave)}
+
+/* Dúvidas */
+.duvidas{padding:var(--respiro) var(--margem) 52px}
+.duvidas .lista{margin-top:30px}
+details{border-top:1px solid var(--linha)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;font-weight:700;font-size:17px;line-height:1.35;list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";content:"+" / "";color:var(--destaque);font:400 28px/1 var(--letra);transition:transform .2s ease}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding-bottom:22px;max-width:62ch;color:var(--texto-suave)}
+
+/* Fechamento: convite, horários e rodapé no mesmo painel */
+.fechamento{padding:18px var(--margem) 44px;background:var(--painel);color:var(--texto-no-painel)}
+.fechamento h2{font-size:clamp(58px,16.6vw,132px);line-height:.9}
+.convite p{max-width:34ch;margin:20px 0 28px;color:var(--texto-suave-no-painel);font-size:17px}
+.atendimento{margin-top:58px}
+.atendimento h3{font-size:32px}
+.atendimento p{color:var(--texto-suave-no-painel)}
+.horas{display:flex;flex-wrap:wrap;gap:2px 24px;margin:16px 0 18px;color:var(--realce);font-size:38px;line-height:1.15}
+.atendimento .regiao{color:var(--texto-no-painel)}
+.rodape{margin-top:46px;color:var(--texto-suave-no-painel);font-size:15px}
+.rodape .link{color:var(--texto-no-painel)}
+.aviso{max-width:58ch;font-size:13px;line-height:1.5}
+
+/* Botão fixo: só no celular, quando nenhum outro botão do WhatsApp está na tela */
+.barra{position:fixed;inset:auto 0 0;z-index:5;display:flex;justify-content:center;padding:12px 16px calc(14px + env(safe-area-inset-bottom));pointer-events:none;transition:transform .2s ease,visibility .2s}
+.barra .botao{width:min(480px,100%);pointer-events:auto}
+.barra--recolhida{transform:translateY(110%);visibility:hidden}
+
+@media (min-width:640px){
+  .abertura{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);align-items:center;padding-left:var(--margem);overflow:hidden}
+  .abertura{min-height:500px}
+  .retrato{grid-area:1/2;width:122%;max-width:none;height:auto;aspect-ratio:747/900;object-position:0 4%;-webkit-mask-image:linear-gradient(#000 66%,transparent 90%);mask-image:linear-gradient(#000 66%,transparent 90%)}
+  .abertura-texto{grid-area:1/1;z-index:1;margin:0;padding:40px 0}
+  .abertura h1{font-size:clamp(50px,8.1vw,104px)}
+  .meta{justify-content:flex-start}
+  .palpebra--fina{display:none}
+  .palpebra--larga{display:block}
+  .mosaico{display:grid;grid-template-columns:5fr 7fr;gap:4px;height:clamp(400px,50vw,720px)}
+  .maior{height:100%;min-height:0;aspect-ratio:auto}
+  .tira{display:grid;grid-template:1fr 1fr/repeat(3,minmax(0,1fr));height:100%;min-height:0;margin:0;overflow:visible}
+  .tira li{min-height:0;cursor:auto}
+  .setas{display:none}
+  .tira img{aspect-ratio:auto}
+  .tira li:last-child{grid-column:span 2}
+  .tira li:last-child img{object-position:50% 46%}
+  .estilos{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .higiene ul{grid-template-columns:1fr 1fr;gap:36px 32px}
+}
+@media (min-width:760px){.barra{display:none}}
+@media (min-width:900px){
+  :root{--margem:max(48px,(100vw - 1180px)/2);--respiro:128px}
+  h2{font-size:clamp(62px,6.4vw,92px)}
+  .abertura{min-height:620px}
+  .retrato{width:98%;aspect-ratio:747/850}
+  .abertura .frase{font-size:26px}
+  .oferta{font-size:19px;margin-top:20px}
+  .acoes{margin-top:30px}
+  .meta{margin-top:30px;gap:2px 28px}
+  .resultados{padding-top:48px}
+  .resultados .sub{justify-content:flex-start;gap:0 40px}
+  .mosaico{margin-top:44px}
+  .avaliacoes{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);column-gap:64px;padding-block:110px}
+  .avaliacoes .cab{grid-column:1/-1;justify-content:flex-start;gap:28px}
+  .avaliacoes blockquote{margin-top:44px;font-size:clamp(56px,5.4vw,76px)}
+  .nota{flex-direction:column;align-items:flex-start;align-self:end;margin:0}
+  .nota .link{margin:0}
+  .precos{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:64px}
+  .tabela{grid-column:2}
+  .tabela:nth-of-type(1),.precos .tabela:first-of-type{margin-top:0}
+  .precos .cab{display:block;grid-row:1/span 2}
+  .curso{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:64px;align-items:center;padding-block:140px}
+  .curso h2{font-size:clamp(112px,12.8vw,184px)}
+  .curso .corpo{max-width:min(46ch,36vw)}
+  .formatos .valor{font-size:clamp(38px,4.6vw,66px)}
+  .curso .frase{margin-top:0}
+  .visagismo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:64px;align-items:center;padding:var(--respiro) var(--margem) var(--respiro) 0}
+  .visagismo .cab{padding:0}
+  .olho{grid-area:1/1/span 2;margin:0}
+  .estilos{display:block;align-self:start;margin:26px -12px 0;padding:0}
+  .higiene{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:64px}
+  .higiene ul{gap:48px 40px;margin-top:8px}
+  .agendar ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:64px}
+  .agendar h3{font-size:clamp(41px,4.2vw,60px)}
+  .agendar li:nth-child(2){margin:44px 0 0}
+  .agendar li:nth-child(3){margin:88px 0 0}
+  .duvidas{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:64px;padding-bottom:96px}
+  .duvidas .lista{margin-top:0}
+  .fechamento{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;align-items:end;padding-bottom:72px}
+  .fechamento h2{font-size:clamp(82px,9.2vw,132px)}
+  .atendimento{margin:0}
+  .horas{flex-wrap:nowrap;font-size:clamp(26px,2.45vw,35px);gap:clamp(12px,1.4vw,20px)}
+  .rodape{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 40px;margin-top:96px}
+}
+@media (min-width:1180px){.tabela ul{columns:2;column-gap:64px}}
+@media (prefers-reduced-motion:reduce){html,.tira{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
-<div style="width:100%;overflow-x:hidden;padding-bottom:96px">
 
-  <!-- ============ HERO ============ -->
-  <header style="background:#241718;color:#F7F0EA;position:relative;overflow:hidden;padding:0 24px">
-    <div class="hero-inner" style="max-width:1060px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:48px;padding:72px 0 64px">
-      <div class="hero-texto" style="flex:1 1 380px;min-width:300px;max-width:520px;display:flex;flex-direction:column;align-items:flex-start;gap:0">
-        <p style="margin:0 0 18px;letter-spacing:.32em;text-transform:uppercase;font-size:11px;color:#E8C4BB;font-weight:700">Taguatinga · DF</p>
-        <h1 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,8vw,86px);line-height:.95;letter-spacing:-.01em">Mandart<br><em style="font-style:italic;color:#E8C4BB">Studio</em></h1>
-        <div style="display:flex;align-items:center;gap:14px;margin:26px 0 18px">
-          <span style="display:block;width:44px;height:1px;background:#8C5F52"></span>
-          <p style="margin:0;letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:#C9B3AC">by Amanda Lima</p>
-        </div>
-        <p style="margin:0 0 30px;color:#D9C3BC;font-size:17px;max-width:38ch">Extensão de cílios &amp; design de sobrancelhas com visagismo, higiene e cuidado — pra realçar o olhar que já é seu.</p>
-        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px">
-          <span style="font-size:12px;letter-spacing:.08em;color:#E8C4BB;border:1px solid rgba(232,196,187,.35);border-radius:999px;padding:6px 14px">✦ Visagismo</span>
-          <span style="font-size:12px;letter-spacing:.08em;color:#E8C4BB;border:1px solid rgba(232,196,187,.35);border-radius:999px;padding:6px 14px">✦ Higiene rigorosa</span>
-          <span style="font-size:12px;letter-spacing:.08em;color:#E8C4BB;border:1px solid rgba(232,196,187,.35);border-radius:999px;padding:6px 14px">✦ Efeito natural</span>
-        </div>
-        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:20px">
-          <a data-local="topo" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio%20%F0%9F%92%95" target="_blank" rel="noopener" style="display:inline-block;background:#22B061;color:#fff;font-weight:700;font-size:16px;padding:16px 36px;border-radius:999px;box-shadow:0 8px 24px rgba(34,176,97,.35)" style-hover="transform:translateY(-2px);box-shadow:0 12px 28px rgba(34,176,97,.45);color:#fff">Agendar no WhatsApp</a>
-          <a href="#precos" style="color:#E8C4BB;font-size:13px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid rgba(232,196,187,.4);padding-bottom:3px" style-hover="color:#fff;border-color:#fff">Ver valores</a>
-        </div>
-      </div>
-      <div class="hero-foto-col" style="flex:0 1 340px;min-width:270px">
-        <div style="aspect-ratio:4/5;border-radius:200px 200px 26px 26px;overflow:hidden;background:linear-gradient(160deg,#8C5F52,#E8C4BB);box-shadow:0 30px 60px rgba(0,0,0,.45);outline:1px solid rgba(232,196,187,.35);outline-offset:10px">
-          <img src="images/hero.jpg" alt="Amanda Lima, lash designer" style="width:100%;height:100%;object-fit:cover;display:block">
-        </div>
-      </div>
+<!-- Abertura -->
+<header class="abertura">
+  <img class="retrato" src="images/hero.jpg" width="747" height="1024" fetchpriority="high" alt="Amanda Lima, lash designer, de jaleco preto e braços cruzados, com a pinça na mão">
+  <div class="abertura-texto">
+    <h1>Mandart <em>Studio</em></h1>
+    <p class="frase">by Amanda Lima, lash designer</p>
+    <p class="oferta">Extensão de cílios e design de sobrancelhas com visagismo, higiene e cuidado, pra realçar o olhar que já é seu.</p>
+    <div class="acoes">
+      <a class="botao" data-local="topo" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio%20%F0%9F%92%95" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+      <a class="link" href="#precos">Ver preços</a>
     </div>
-  </header>
-
-  <!-- faixa marquee -->
-  <div aria-hidden="true" style="background:#8C5F52;color:#F7F0EA;overflow:hidden;padding:12px 0;white-space:nowrap">
-    <div style="display:inline-flex;gap:0;animation:marquee 26s linear infinite">
-      <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;letter-spacing:.14em;padding-right:32px">Volume brasileiro ✦ Fox eyes ✦ Efeito Kim ✦ Brow lamination ✦ Volume egípcio ✦ Wispy ✦ Design com henna ✦&nbsp;</span>
-      <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;letter-spacing:.14em;padding-right:32px">Volume brasileiro ✦ Fox eyes ✦ Efeito Kim ✦ Brow lamination ✦ Volume egípcio ✦ Wispy ✦ Design com henna ✦&nbsp;</span>
-    </div>
+    <div class="meta"><p>Taguatinga Sul · DF</p><p><span aria-hidden="true">★</span> 5,0 no Google</p></div>
   </div>
+</header>
+<svg class="palpebra palpebra--fina" viewBox="0 0 390 104" aria-hidden="true"><path d="M0 -2H390V0Q195 80 0 0Z"/><path class="fios" d="M26.1 8.1Q16.1 34.6 -10.8 35.7Q20.0 34.6 32.5 8.1ZM49.7 15.8Q41.0 43.8 16.0 50.0Q44.8 43.8 56.1 15.8ZM73.4 22.3Q66.1 51.6 44.0 62.7Q69.9 51.6 79.8 22.3ZM97.1 27.6Q91.3 58.0 72.9 73.5Q95.1 58.0 103.5 27.6ZM120.8 31.7Q116.6 63.0 102.7 82.2Q120.5 63.0 127.2 31.7ZM144.4 34.6Q142.0 66.6 133.1 88.8Q145.9 66.6 150.8 34.6ZM168.1 36.4Q167.5 68.8 163.9 93.1Q171.4 68.8 174.5 36.4ZM191.8 37.0Q193.1 69.5 195.0 95.0Q196.9 69.5 198.2 37.0ZM215.5 36.4Q218.6 68.8 226.1 93.1Q222.5 68.8 221.9 36.4ZM239.2 34.6Q244.1 66.6 256.9 88.8Q248.0 66.6 245.6 34.6ZM262.8 31.7Q269.5 63.0 287.3 82.2Q273.4 63.0 269.2 31.7ZM286.5 27.6Q294.9 58.0 317.1 73.5Q298.7 58.0 292.9 27.6ZM310.2 22.3Q320.1 51.6 346.0 62.7Q323.9 51.6 316.6 22.3ZM333.9 15.8Q345.2 43.8 374.0 50.0Q349.0 43.8 340.3 15.8ZM357.6 8.1Q370.0 34.6 400.8 35.7Q373.9 34.6 363.9 8.1Z"/></svg>
+<svg class="palpebra palpebra--larga" viewBox="0 0 1440 196" aria-hidden="true"><path d="M0 -2H1440V0Q720 168 0 0Z"/><path class="fios" d="M67.2 13.0Q50.7 53.8 6.9 52.3Q56.4 53.8 76.8 13.0ZM107.8 21.2Q92.0 63.3 49.1 65.6Q97.7 63.3 117.2 21.2ZM148.3 28.9Q133.3 72.2 91.8 78.2Q139.0 72.2 157.8 28.9ZM188.8 36.1Q174.7 80.4 134.8 90.2Q180.4 80.4 198.3 36.1ZM229.2 42.7Q216.2 88.1 178.2 101.5Q221.9 88.1 238.8 42.7ZM269.8 48.8Q257.7 95.2 222.0 112.1Q263.4 95.2 279.2 48.8ZM310.2 54.4Q299.3 101.6 266.1 121.9Q305.0 101.6 319.8 54.4ZM350.8 59.5Q341.0 107.5 310.6 130.9Q346.7 107.5 360.2 59.5ZM391.3 64.0Q382.7 112.7 355.3 139.1Q388.4 112.7 400.8 64.0ZM431.7 68.0Q424.4 117.4 400.3 146.5Q430.1 117.4 441.2 68.0ZM472.2 71.4Q466.1 121.4 445.5 153.0Q471.8 121.4 481.8 71.4ZM512.8 74.4Q507.9 124.8 490.9 158.7Q513.6 124.8 522.2 74.4ZM553.2 76.7Q549.7 127.6 536.5 163.4Q555.4 127.6 562.8 76.7ZM593.8 78.6Q591.6 129.7 582.3 167.2Q597.3 129.7 603.2 78.6ZM634.2 79.9Q633.4 131.3 628.1 170.1Q639.1 131.3 643.8 79.9ZM674.8 80.7Q675.3 132.2 674.0 172.0Q681.0 132.2 684.2 80.7ZM715.2 81.0Q717.1 132.5 720.0 173.0Q722.9 132.5 724.8 81.0ZM755.8 80.7Q759.0 132.2 766.0 172.0Q764.7 132.2 765.3 80.7ZM796.2 79.9Q800.9 131.3 811.9 170.1Q806.6 131.3 805.8 79.9ZM836.8 78.6Q842.7 129.7 857.7 167.2Q848.4 129.7 846.3 78.6ZM877.3 76.7Q884.6 127.6 903.5 163.4Q890.3 127.6 886.8 76.7ZM917.8 74.4Q926.4 124.8 949.1 158.7Q932.1 124.8 927.3 74.4ZM958.3 71.4Q968.2 121.4 994.5 153.0Q973.9 121.4 967.8 71.4ZM998.8 68.0Q1009.9 117.4 1039.7 146.5Q1015.6 117.4 1008.2 68.0ZM1039.3 64.0Q1051.6 112.7 1084.7 139.1Q1057.3 112.7 1048.8 64.0ZM1079.8 59.5Q1093.3 107.5 1129.4 130.9Q1099.0 107.5 1089.2 59.5ZM1120.3 54.4Q1135.0 101.6 1173.9 121.9Q1140.7 101.6 1129.8 54.4ZM1160.8 48.8Q1176.6 95.2 1218.0 112.1Q1182.3 95.2 1170.2 48.8ZM1201.2 42.7Q1218.1 88.1 1261.8 101.5Q1223.8 88.1 1210.8 42.7ZM1241.8 36.1Q1259.6 80.4 1305.2 90.2Q1265.3 80.4 1251.3 36.1ZM1282.2 28.9Q1301.0 72.2 1348.2 78.2Q1306.7 72.2 1291.8 28.9ZM1322.8 21.2Q1342.3 63.3 1390.9 65.6Q1348.0 63.3 1332.3 21.2ZM1363.2 13.0Q1383.6 53.8 1433.1 52.3Q1389.3 53.8 1372.8 13.0Z"/></svg>
 
-  <!-- ============ RESULTADOS ============ -->
-  <section id="resultados" style="max-width:1060px;margin:0 auto;padding:88px 24px 64px">
-    <div style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:36px">
-      <div>
-        <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#8C5F52;font-weight:700">01 — Feitos pela Amanda</p>
-        <h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05">Resultados</h2>
-      </div>
-      <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:#8C5F52">olhar por olhar, fio por fio</p>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
-      <div style="grid-row:span 2;border-radius:18px;overflow:hidden;background:#E8C4BB"><img src="images/resultado-7.jpg" alt="Cliente com extensão de cílios" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;min-height:100%"></div>
-      <div style="aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#E8C4BB"><img src="images/resultado-1.jpg" alt="Cílios e design de sobrancelha" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-      <div style="aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#E8C4BB"><img src="images/resultado-2.jpg" alt="Cliente com extensão de cílios" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-      <div style="aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#E8C4BB"><img src="images/resultado-3.jpg" alt="Extensão de cílios nos dois olhos" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-      <div style="aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#E8C4BB"><img src="images/resultado-5.jpg" alt="Volume em olhos castanhos" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-      <div style="aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#E8C4BB"><img src="images/resultado-8.jpg" alt="Design de sobrancelha e cílios" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"></div>
-    </div>
-  </section>
+<main>
 
-  <!-- ============ VISAGISMO ============ -->
-  <section id="visagismo" style="max-width:1060px;margin:0 auto;padding:24px 24px 72px">
-    <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#8C5F52;font-weight:700;text-align:center">02 — O que me diferencia</p>
-    <h2 style="margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05;text-align:center">Cílios pensados <em style="font-style:italic;color:#8C5F52">pro seu olhar</em></h2>
-    <p style="margin:0 auto 40px;text-align:center;color:#5C4A45;max-width:52ch;font-size:16px">Cada mapeamento é desenhado pro formato do seu olho — pra realçar o que você tem de mais bonito, com naturalidade.</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:26px 24px;text-align:center">
-        <p style="margin:0 0 6px;font-family:'Cormorant Garamond',serif;font-size:26px;color:#2B1D1E">Boneca</p>
-        <p style="margin:0;font-size:14px;color:#5C4A45">Abre e amplia o olhar.</p>
-      </div>
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:26px 24px;text-align:center">
-        <p style="margin:0 0 6px;font-family:'Cormorant Garamond',serif;font-size:26px;color:#2B1D1E">Gatinho</p>
-        <p style="margin:0;font-size:14px;color:#5C4A45">Alonga e puxa o canto externo.</p>
-      </div>
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:26px 24px;text-align:center">
-        <p style="margin:0 0 6px;font-family:'Cormorant Garamond',serif;font-size:26px;color:#2B1D1E">Esquilo</p>
-        <p style="margin:0;font-size:14px;color:#5C4A45">Levanta e ilumina o olhar.</p>
-      </div>
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:26px 24px;text-align:center">
-        <p style="margin:0 0 6px;font-family:'Cormorant Garamond',serif;font-size:26px;color:#2B1D1E">Wispy</p>
-        <p style="margin:0;font-size:14px;color:#5C4A45">Texturizado e moderno.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ BIOSSEGURANÇA ============ -->
-  <section id="seguranca" style="background:#241718;color:#F7F0EA;padding:80px 24px">
-    <div style="max-width:1060px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
-      <div style="flex:1 1 320px;min-width:280px">
-        <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#E8C4BB;font-weight:700">03 — Sua saúde em primeiro lugar</p>
-        <h2 style="margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05">Higiene &amp; <em style="font-style:italic;color:#E8C4BB">segurança</em></h2>
-        <p style="margin:0 0 18px;color:#D9C3BC;max-width:40ch;font-size:16px">Um studio sério cuida do seu olho tanto quanto do resultado. Aqui é assim:</p>
-        <p style="margin:0;font-size:13px;color:#C9B3AC">Em conformidade com a Instrução Normativa nº 1/2026 — Vigilância Sanitária do DF.</p>
-      </div>
-      <ul style="flex:1 1 380px;min-width:280px;list-style:none;margin:0;padding:0;display:grid;gap:12px">
-        <li style="display:flex;gap:16px;align-items:flex-start;background:rgba(247,240,234,.06);border:1px solid rgba(232,196,187,.22);border-radius:16px;padding:18px 20px">
-          <span style="color:#22B061;font-weight:700;font-size:18px;line-height:1.4">✓</span>
-          <div><strong style="display:block;font-size:15px">Materiais descartáveis por cliente</strong><span style="font-size:13px;color:#C9B3AC">Escovinhas, protetores e aplicadores novos a cada atendimento.</span></div>
-        </li>
-        <li style="display:flex;gap:16px;align-items:flex-start;background:rgba(247,240,234,.06);border:1px solid rgba(232,196,187,.22);border-radius:16px;padding:18px 20px">
-          <span style="color:#22B061;font-weight:700;font-size:18px;line-height:1.4">✓</span>
-          <div><strong style="display:block;font-size:15px">Esterilização em autoclave</strong><span style="font-size:13px;color:#C9B3AC">Pinças esterilizadas de verdade — sem estufa.</span></div>
-        </li>
-        <li style="display:flex;gap:16px;align-items:flex-start;background:rgba(247,240,234,.06);border:1px solid rgba(232,196,187,.22);border-radius:16px;padding:18px 20px">
-          <span style="color:#22B061;font-weight:700;font-size:18px;line-height:1.4">✓</span>
-          <div><strong style="display:block;font-size:15px">Ficha de anamnese</strong><span style="font-size:13px;color:#C9B3AC">Avaliação antes do procedimento pra evitar alergias e reações.</span></div>
-        </li>
-        <li style="display:flex;gap:16px;align-items:flex-start;background:rgba(247,240,234,.06);border:1px solid rgba(232,196,187,.22);border-radius:16px;padding:18px 20px">
-          <span style="color:#22B061;font-weight:700;font-size:18px;line-height:1.4">✓</span>
-          <div><strong style="display:block;font-size:15px">Ambiente higienizado</strong><span style="font-size:13px;color:#C9B3AC">Limpeza e álcool 70% entre cada cliente.</span></div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ PREÇOS ============ -->
-  <sc-if value="{{ mostrarPrecos }}" hint-placeholder-val="{{ true }}">
-  <section id="precos" style="max-width:760px;margin:0 auto;padding:88px 24px 64px">
-    <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#8C5F52;font-weight:700;text-align:center">04 — Tabela de valores</p>
-    <h2 style="margin:0 0 44px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05;text-align:center">Serviços</h2>
-
-    <div style="margin-bottom:40px">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px">
-        <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;font-size:26px;color:#8C5F52">Cílios</h3>
-        <span style="flex:1;height:1px;background:#E8C4BB"></span>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Volume brasileiro</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 145</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Volume brasileiro marrom</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 155</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Brasileirão <span style="display:block;font-size:12px;color:#8C5F52;font-weight:400">maior durabilidade (+30 dias)</span></span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 210</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Volume egípcio</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 145</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Mega egípcio</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 160</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Mega egípcio <span style="display:block;font-size:12px;color:#8C5F52;font-weight:400">maior durabilidade (+30 dias)</span></span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 210</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Efeito sirena</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 150</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Efeito Kim</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 180</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Fox Eyes</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 170</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Fox Eyes marrom</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 175</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0"><span style="font-weight:500">Mega Fox</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 210</span></div>
-    </div>
-
-    <div>
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px">
-        <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;font-size:26px;color:#8C5F52">Sobrancelhas</h3>
-        <span style="flex:1;height:1px;background:#E8C4BB"></span>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Design de sobrancelha</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 35</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed #E3D3CC"><span style="font-weight:500">Design com henna</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 50</span></div>
-      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0"><span style="font-weight:500">Brow lamination</span><span style="font-family:'Cormorant Garamond',serif;font-size:20px;white-space:nowrap">R$ 120</span></div>
-    </div>
-  </section>
-  </sc-if>
-
-  <!-- ============ COMO FUNCIONA ============ -->
-  <section id="como-funciona" style="max-width:1060px;margin:0 auto;padding:24px 24px 72px">
-    <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#8C5F52;font-weight:700;text-align:center">05 — Simples assim</p>
-    <h2 style="margin:0 0 44px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05;text-align:center">Como agendar</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:28px 26px">
-        <p style="margin:0 0 10px;font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#E8C4BB">1</p>
-        <strong style="display:block;font-size:16px;margin-bottom:6px">Escolha</strong>
-        <span style="font-size:14px;color:#5C4A45">Fale no WhatsApp, tire suas dúvidas e escolha o estilo perfeito pra você.</span>
-      </div>
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:28px 26px">
-        <p style="margin:0 0 10px;font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#E8C4BB">2</p>
-        <strong style="display:block;font-size:16px;margin-bottom:6px">Reserve</strong>
-        <span style="font-size:14px;color:#5C4A45">Garanta seu horário com um sinal de 50% via Pix. O restante você paga no dia.</span>
-      </div>
-      <div style="background:#FFFDFB;border:1px solid #EFE0D9;border-radius:18px;padding:28px 26px">
-        <p style="margin:0 0 10px;font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#E8C4BB">3</p>
-        <strong style="display:block;font-size:16px;margin-bottom:6px">Realce o olhar</strong>
-        <span style="font-size:14px;color:#5C4A45">Chegue sem maquiagem nos olhos e saia com o olhar renovado ✨</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
-  <section id="faq" style="max-width:760px;margin:0 auto;padding:24px 24px 72px">
-    <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#8C5F52;font-weight:700;text-align:center">06 — Antes de agendar</p>
-    <h2 style="margin:0 0 32px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,5vw,54px);line-height:1.05;text-align:center">Dúvidas frequentes</h2>
-    <div>
-      <details style="border-bottom:1px dashed #E3D3CC;padding:16px 0">
-        <summary style="cursor:pointer;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none">Como me preparo pro dia?<span style="color:#8C5F52;font-size:22px;line-height:1">+</span></summary>
-        <p style="margin:10px 0 0;color:#5C4A45;font-size:15px">Venha sem maquiagem nos olhos (principalmente rímel) e sem lente de contato. Se puder, lave o cabelo antes — depois é importante ficar 24h sem molhar a região dos olhos.</p>
-      </details>
-      <details style="border-bottom:1px dashed #E3D3CC;padding:16px 0">
-        <summary style="cursor:pointer;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none">De quanto em quanto tempo faço manutenção?<span style="color:#8C5F52;font-size:22px;line-height:1">+</span></summary>
-        <p style="margin:10px 0 0;color:#5C4A45;font-size:15px">O ideal é a cada 15 a 20 dias. Entre 21 e 24 dias há um valor de manutenção diferenciado. Depois de 25 dias, o indicado é remover e aplicar de novo.</p>
-      </details>
-      <details style="border-bottom:1px dashed #E3D3CC;padding:16px 0">
-        <summary style="cursor:pointer;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none">Preciso vir com quantos fios pra manutenção?<span style="color:#8C5F52;font-size:22px;line-height:1">+</span></summary>
-        <p style="margin:10px 0 0;color:#5C4A45;font-size:15px">Com pelo menos 50% dos fios ainda aplicados. Abaixo disso, cobra-se como aplicação nova, pelo tempo e material necessários.</p>
-      </details>
-      <details style="padding:16px 0">
-        <summary style="cursor:pointer;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none">Existe alguma contraindicação?<span style="color:#8C5F52;font-size:22px;line-height:1">+</span></summary>
-        <p style="margin:10px 0 0;color:#5C4A45;font-size:15px">Sim: glaucoma, blefarite, alergias ou irritações ativas na região dos olhos. Gestantes só com liberação por escrito do obstetra. Na dúvida, me chama que a gente avalia juntas.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- ============ INFO ============ -->
-  <section id="info" style="max-width:760px;margin:0 auto;padding:0 24px 72px">
-    <div style="background:#241718;color:#F7F0EA;border-radius:24px;padding:40px 28px;text-align:center">
-      <p style="margin:0 0 4px;font-family:'Cormorant Garamond',serif;font-size:28px">Segunda a sábado</p>
-      <p style="margin:0 0 18px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#C9B3AC">hora marcada</p>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px">
-        <span style="background:rgba(232,196,187,.14);border:1px solid rgba(232,196,187,.4);padding:7px 16px;border-radius:999px;font-size:14px">09:00</span>
-        <span style="background:rgba(232,196,187,.14);border:1px solid rgba(232,196,187,.4);padding:7px 16px;border-radius:999px;font-size:14px">11:00</span>
-        <span style="background:rgba(232,196,187,.14);border:1px solid rgba(232,196,187,.4);padding:7px 16px;border-radius:999px;font-size:14px">14:00</span>
-        <span style="background:rgba(232,196,187,.14);border:1px solid rgba(232,196,187,.4);padding:7px 16px;border-radius:999px;font-size:14px">16:00</span>
-        <span style="background:rgba(232,196,187,.14);border:1px solid rgba(232,196,187,.4);padding:7px 16px;border-radius:999px;font-size:14px">18:00</span>
-      </div>
-      <p style="margin:0 0 10px">📍 Taguatinga-DF</p>
-      <p style="margin:0;font-size:13px;color:#C9B3AC">Endereço completo enviado na confirmação do agendamento.<br>Pagamento: Pix, cartão ou dinheiro. Remarcações com 24h de antecedência.</p>
-    </div>
-  </section>
-
-  <!-- ============ AVALIAÇÕES ============ -->
-  <section id="avaliacoes" style="max-width:760px;margin:0 auto;padding:0 24px 80px;text-align:center">
-    <p style="margin:0 0 8px;letter-spacing:.28em;text-transform:uppercase;font-size:11px;color:#8C5F52;font-weight:700">O que dizem as clientes</p>
-    <p style="margin:0 0 10px;color:#8C5F52;letter-spacing:4px;font-size:24px">★★★★★</p>
-    <p style="margin:0 auto 24px;color:#5C4A45;max-width:46ch">Veja as avaliações reais de quem já passou pelo studio.</p>
-    <a href="https://g.page/r/CYjA6mbR8mlHEAE" target="_blank" rel="noopener" style="display:inline-block;border:1.5px solid #8C5F52;color:#8C5F52;padding:13px 30px;border-radius:999px;font-weight:700;font-size:14px" style-hover="background:#8C5F52;color:#F7F0EA">Ver avaliações no Google</a>
-  </section>
-
-  <!-- ============ CTA FINAL ============ -->
-  <section style="background:#241718;color:#F7F0EA;padding:88px 24px;text-align:center">
-    <h2 style="margin:0 0 12px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,6vw,60px);line-height:1.05">Pronta pra <em style="font-style:italic;color:#E8C4BB">renovar o olhar?</em></h2>
-    <p style="margin:0 0 30px;color:#D9C3BC">Me chama no WhatsApp que eu te ajudo a escolher o estilo ideal 💕</p>
-    <a data-local="final" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio%20%F0%9F%92%95" target="_blank" rel="noopener" style="display:inline-block;background:#22B061;color:#fff;font-weight:700;font-size:17px;padding:17px 40px;border-radius:999px;box-shadow:0 8px 24px rgba(34,176,97,.35)" style-hover="transform:translateY(-2px);color:#fff">Agendar no WhatsApp</a>
-  </section>
-
-  <footer style="text-align:center;padding:30px 24px 44px;font-size:14px;color:#8C5F52">
-    Mandart Studio · by Amanda Lima<br>
-    <a href="https://www.instagram.com/mandartst.studio" target="_blank" rel="noopener" style="color:#8C5F52;text-decoration:underline">@mandartst.studio</a>
-    <p style="margin:18px auto 0;max-width:52ch;font-size:12px;line-height:1.5;color:#8C5F52">Este site usa cookies do Google Analytics para medir, de forma agregada, as visitas e os cliques. <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener" style="color:#8C5F52;text-decoration:underline">Saiba mais</a></p>
-  </footer>
-
-  <!-- barra fixa -->
-  <sc-if value="{{ mostrarBarraFixa }}" hint-placeholder-val="{{ true }}">
-  <div style="position:fixed;bottom:0;left:0;right:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,#F7F0EA 65%,transparent);display:flex;justify-content:center;z-index:50">
-    <a data-local="barra_fixa" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio%20%F0%9F%92%95" target="_blank" rel="noopener" style="display:block;width:min(480px,100%);text-align:center;background:#22B061;color:#fff;font-weight:700;font-size:16px;padding:15px 34px;border-radius:999px;box-shadow:0 6px 20px rgba(34,176,97,.35)">💕 Agendar no WhatsApp</a>
+<!-- Resultados -->
+<section class="resultados" id="resultados">
+  <div class="cab">
+    <h2>Resultados</h2>
+    <div class="sub"><p>Feitos pela Amanda</p><p class="frase">olhar por olhar, fio por fio</p></div>
   </div>
-  </sc-if>
+  <div class="mosaico">
+    <img class="maior" src="images/resultado-1.jpg" alt="Close de olho claro com extensão de cílios e sobrancelha desenhada" loading="lazy">
+    <!-- Setas das fotos que rolam pro lado. Trocou uma foto? Confira se o alto dela está livre: é onde a seta fica -->
+    <div class="setas" hidden>
+      <button class="seta fechada" type="button" aria-label="Foto anterior"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M6 29.6Q21 22 36.6 24.2Q28.6 20.4 24.4 11Q32.8 20.8 45.5 26Q32.8 31.2 24.4 41Q28.6 31.6 36.6 27.8Q21 25.4 6 29.6Z"/></svg></button>
+      <button class="seta" type="button" aria-label="Próxima foto"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M6 29.6Q21 22 36.6 24.2Q28.6 20.4 24.4 11Q32.8 20.8 45.5 26Q32.8 31.2 24.4 41Q28.6 31.6 36.6 27.8Q21 25.4 6 29.6Z"/></svg></button>
+    </div>
+    <ul class="tira" tabindex="0" aria-label="Mais resultados">
+      <li><img src="images/resultado-7.jpg" alt="Rosto de cliente com cílios volumosos e sobrancelha penteada" loading="lazy"></li>
+      <li><img src="images/resultado-3.jpg" alt="Perfil de cliente com volume cheio nos dois olhos" loading="lazy"></li>
+      <li><img src="images/resultado-5.jpg" alt="Rosto de cliente com cílios de efeito discreto" loading="lazy"></li>
+      <li><img src="images/resultado-8.jpg" alt="Design de sobrancelha com cílios leves" loading="lazy"></li>
+      <li><img src="images/resultado-2.jpg" alt="Olhos castanhos com cílios alongados no canto externo e sobrancelha desenhada" loading="lazy"></li>
+    </ul>
+  </div>
+</section>
 
-</div>
+<!-- Avaliações: nota e total são os do Google. Confira de vez em quando.
+     Para trocar a frase, copie uma avaliação do Google sem mudar nada -->
+<section class="avaliacoes" id="avaliacoes">
+  <div class="cab"><h2>Avaliações</h2><p>O que dizem as clientes</p></div>
+  <div>
+    <blockquote>“Desde o meu primeiro atendimento com a Amanda, me apaixonei pelo trabalho dela!”</blockquote>
+    <p class="autora"><strong>Karla A.</strong> no Google</p>
+  </div>
+  <div class="nota">
+    <b>5,0</b>
+    <div><p class="estrelas" role="img" aria-label="5 de 5 estrelas">★★★★★</p><p>11 avaliações no Google</p></div>
+    <a class="link" href="https://g.page/r/CYjA6mbR8mlHEAE" target="_blank" rel="noopener">Ver todas no Google</a>
+  </div>
+</section>
+
+<!-- Preços -->
+<section class="precos" id="precos">
+  <div class="cab"><h2>Serviços</h2><p class="sub">Tabela de valores</p></div>
+  <div class="tabela">
+    <h3>Cílios</h3>
+    <ul>
+      <li><span class="servico">Volume brasileiro</span><span class="pontos"></span><span class="valor">R$ 145</span></li>
+      <li><span class="servico">Volume egípcio</span><span class="pontos"></span><span class="valor">R$ 145</span></li>
+      <li><span class="servico">Efeito sirena</span><span class="pontos"></span><span class="valor">R$ 150</span></li>
+      <li><span class="servico">Volume brasileiro marrom</span><span class="pontos"></span><span class="valor">R$ 155</span></li>
+      <li><span class="servico">Mega egípcio</span><span class="pontos"></span><span class="valor">R$ 160</span></li>
+      <li><span class="servico">Fox Eyes</span><span class="pontos"></span><span class="valor">R$ 170</span></li>
+      <li><span class="servico">Fox Eyes marrom</span><span class="pontos"></span><span class="valor">R$ 175</span></li>
+      <li><span class="servico">Efeito Kim</span><span class="pontos"></span><span class="valor">R$ 180</span></li>
+      <li><span class="servico">Brasileirão</span><small>maior durabilidade (+30 dias)</small><span class="pontos"></span><span class="valor">R$ 210</span></li>
+      <li><span class="servico">Mega egípcio</span><small>maior durabilidade (+30 dias)</small><span class="pontos"></span><span class="valor">R$ 210</span></li>
+      <li><span class="servico">Mega Fox</span><span class="pontos"></span><span class="valor">R$ 210</span></li>
+    </ul>
+  </div>
+  <div class="tabela">
+    <h3>Sobrancelhas</h3>
+    <ul>
+      <li><span class="servico">Design de sobrancelha</span><span class="pontos"></span><span class="valor">R$ 35</span></li>
+      <li><span class="servico">Design com henna</span><span class="pontos"></span><span class="valor">R$ 50</span></li>
+      <li><span class="servico">Brow lamination</span><span class="pontos"></span><span class="valor">R$ 120</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Curso -->
+<section class="curso" id="curso">
+  <h2><span>Curso </span><span>Lash </span><span>Designer</span></h2>
+  <div>
+    <p class="frase">Pra trabalhar com cílios</p>
+    <p class="corpo">Dois dias comigo: um de teoria, um de prática em modelo real. Você faz sozinha ou em dupla, no máximo duas alunas por turma.</p>
+    <!-- Com turma marcada, tire a linha abaixo do comentário e troque a data:
+    <p class="frase">Próxima turma: 00 e 00 de mês</p> -->
+    <ul class="inclui">
+      <li>Teoria</li>
+      <li>Tipos de cílios</li>
+      <li>Mapeamento</li>
+      <li>Biossegurança</li>
+      <li>Modelo pra praticar</li>
+      <li>Certificado</li>
+    </ul>
+    <div class="formatos">
+      <div><h3>Básico</h3><p class="valor">R$ 900</p><p>sem material</p></div>
+      <div><h3>Completo</h3><p class="valor">R$ 1.400</p><p>com kit de material</p></div>
+    </div>
+    <a class="botao" data-local="curso" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20do%20Curso%20Lash%20Designer" target="_blank" rel="noopener">Falar do curso no WhatsApp</a>
+  </div>
+</section>
+
+<!-- Visagismo: toque em um estilo e os cílios do olho mudam -->
+<section class="visagismo" id="visagismo">
+  <div class="cab">
+    <h2>Cílios pensados pro seu olhar</h2>
+    <p class="sub chamada">O que me diferencia</p>
+    <p class="sub">Cada mapeamento é desenhado pro formato do seu olho, pra realçar o que você tem de mais bonito, com naturalidade.</p>
+  </div>
+  <svg class="olho" viewBox="92 -18 836 560" aria-hidden="true">
+    <image x="92" y="-18" width="836" height="560" href="images/olho.webp"/>
+    <defs><path id="fios-frente" d="M218 362Q202 353 191 340Q200 355 217 365ZM220 360Q201 352 194 334Q200 354 218 364ZM222 359Q205 350 202 330Q203 351 220 362ZM232 348Q213 337 203 321Q211 339 230 351ZM233 346Q213 338 207 316Q211 339 232 350ZM235 345Q215 335 212 311Q213 336 233 348ZM248 333Q223 318 212 296Q221 320 245 337ZM249 331Q225 314 216 287Q222 316 247 335ZM251 330Q227 316 226 286Q224 317 248 334ZM263 319Q232 302 220 271Q229 304 260 324ZM264 318Q231 300 224 263Q228 303 262 322ZM266 316Q234 295 232 254Q230 297 263 321ZM276 308Q238 285 224 246Q234 287 272 314ZM278 307Q238 283 230 237Q234 285 274 312ZM280 306Q244 279 239 235Q240 281 276 311ZM294 296Q254 263 234 222Q250 266 290 300ZM296 294Q256 257 244 210Q252 259 291 299ZM298 293Q257 260 259 206Q253 262 294 298ZM309 286Q270 249 250 207Q266 251 304 291ZM311 285Q267 247 259 192Q263 249 307 290ZM313 284Q270 243 274 184Q266 245 308 288ZM330 275Q289 225 271 173Q285 227 324 279ZM332 274Q290 226 286 168Q286 228 327 278ZM334 273Q295 222 301 161Q291 223 328 277ZM349 266Q312 211 295 157Q307 212 344 270ZM351 266Q310 204 309 138Q306 206 346 269ZM353 265Q317 208 326 146Q313 209 348 268ZM367 260Q334 197 312 143Q329 199 361 263ZM369 259Q334 190 328 125Q330 192 364 262ZM371 258Q330 200 341 132Q325 201 366 262ZM383 255Q360 180 336 120Q356 181 377 257ZM385 255Q370 172 352 105Q366 173 379 256ZM387 253Q345 185 369 108Q340 185 382 256ZM407 249Q372 173 359 105Q368 174 401 251ZM409 248Q367 169 372 89Q362 170 403 251ZM412 248Q387 164 394 90Q383 164 405 250ZM425 246Q405 164 389 98Q400 165 418 247ZM427 246Q415 151 402 73Q410 151 420 246ZM429 245Q419 162 421 93Q415 162 423 246ZM446 243Q418 156 416 79Q413 157 440 245ZM448 243Q424 153 445 74Q420 153 442 244ZM450 243Q437 157 468 85Q433 156 444 244ZM464 241Q436 151 435 72Q432 152 458 243ZM467 242Q444 152 453 73Q440 152 460 243ZM469 241Q442 150 476 69Q437 150 463 243ZM483 242Q479 150 467 75Q474 150 477 242ZM486 242Q493 142 482 59Q489 142 479 242ZM488 242Q495 149 501 72Q490 148 481 242ZM505 243Q513 148 501 70Q508 148 499 243ZM507 243Q514 147 521 68Q509 146 501 243ZM510 244Q534 154 547 79Q529 153 503 242ZM525 246Q561 170 542 94Q557 170 519 244ZM527 247Q568 160 564 77Q563 159 521 244ZM529 246Q547 162 575 97Q542 161 523 245ZM543 249Q582 178 563 104Q577 178 537 246ZM545 250Q585 172 583 95Q581 171 540 247ZM547 250Q592 180 601 108Q587 178 542 247ZM563 254Q608 188 598 114Q603 187 558 250ZM565 254Q610 185 614 113Q605 183 560 251ZM567 255Q608 189 625 126Q604 187 562 251ZM582 259Q626 205 611 137Q621 204 578 255ZM585 260Q633 204 630 134Q628 202 580 255ZM587 260Q629 202 638 141Q625 201 582 256ZM602 265Q648 216 643 151Q643 214 598 261ZM605 266Q650 212 660 151Q646 210 600 262ZM607 267Q652 219 672 168Q648 216 602 262ZM619 272Q663 235 657 174Q659 233 615 267ZM621 272Q666 227 674 171Q662 225 617 268ZM623 273Q670 234 687 183Q666 232 619 268ZM638 280Q686 254 686 193Q682 252 635 274ZM640 281Q684 249 694 198Q680 246 636 276ZM642 282Q688 250 707 205Q684 247 638 276ZM656 289Q701 268 708 215Q698 265 653 283ZM658 290Q706 264 721 214Q702 260 655 284ZM660 291Q704 269 726 231Q701 265 657 285ZM674 298Q718 280 725 228Q715 277 672 292ZM676 300Q720 280 733 233Q717 277 674 294ZM678 301Q718 280 738 245Q715 277 676 295ZM692 309Q732 294 734 245Q728 291 690 303ZM693 310Q736 297 747 249Q733 294 692 304ZM695 311Q737 299 755 259Q734 295 694 305ZM706 318Q746 311 752 262Q743 309 706 313ZM708 320Q752 311 767 264Q750 308 707 314ZM710 321Q750 309 769 275Q747 306 709 316ZM723 330Q760 326 772 283Q758 323 722 325ZM725 331Q763 328 781 289Q761 325 724 326ZM727 333Q765 326 786 295Q763 323 726 327ZM740 344Q776 348 792 306Q773 345 741 338ZM742 345Q779 346 799 310Q777 343 742 340ZM744 347Q778 349 799 318Q776 346 744 341ZM228 352Q210 343 201 328Q208 345 226 355ZM231 349Q213 340 206 321Q210 341 229 352ZM234 346Q215 336 212 314Q213 338 232 349ZM222 358Q205 346 198 328Q203 347 220 361ZM240 340Q218 333 211 309Q216 334 238 344ZM274 310Q238 285 221 250Q234 288 271 315ZM278 307Q241 284 230 244Q237 287 274 312ZM281 304Q245 280 242 236Q241 282 278 310ZM268 315Q240 292 230 260Q237 294 265 319ZM287 299Q245 277 235 228Q241 280 284 305ZM330 275Q288 225 273 170Q284 227 325 279ZM334 273Q295 224 292 167Q290 226 329 277ZM338 271Q298 223 305 162Q293 224 333 275ZM323 279Q288 226 282 172Q284 228 318 282ZM345 268Q299 220 300 155Q295 221 340 272ZM392 252Q362 178 344 114Q358 179 385 255ZM396 251Q365 174 360 104Q360 175 390 254ZM400 250Q373 173 385 102Q368 174 394 253ZM384 255Q363 185 355 125Q359 186 378 257ZM407 248Q371 175 372 103Q367 176 402 251ZM456 243Q450 150 438 74Q446 150 449 243ZM460 242Q453 150 456 74Q449 150 454 243ZM464 242Q455 156 470 85Q450 156 458 243ZM448 244Q452 154 448 81Q448 154 442 243ZM472 242Q454 153 460 78Q449 154 466 243ZM524 246Q557 162 543 84Q552 162 518 244ZM528 246Q560 161 558 83Q555 160 522 244ZM532 247Q569 166 587 94Q565 164 526 245ZM516 245Q553 163 549 85Q549 162 510 243ZM540 248Q566 173 572 107Q562 172 535 246ZM590 261Q635 208 624 139Q631 206 585 257ZM594 263Q638 211 640 149Q634 209 589 258ZM598 264Q639 214 650 159Q635 212 593 260ZM582 259Q634 213 633 144Q630 211 578 255ZM606 266Q643 213 650 157Q639 211 601 263ZM650 286Q693 261 696 209Q689 259 647 280ZM654 288Q696 266 708 220Q692 262 651 282ZM657 290Q704 266 725 223Q701 263 654 284ZM642 282Q689 262 700 211Q685 259 640 277ZM665 293Q705 267 718 225Q702 264 662 288ZM703 316Q745 308 755 259Q741 304 702 310ZM706 318Q747 309 761 266Q744 306 705 313ZM710 320Q748 313 766 278Q745 309 709 315ZM696 312Q738 306 753 259Q735 303 695 306ZM717 325Q753 313 767 277Q751 311 715 320Z"/></defs>
+    <g fill="#6f3d2f"><use href="#fios-frente" opacity=".1" transform="translate(3 8)"/><use href="#fios-frente" opacity=".07" transform="translate(6 14)"/></g>
+    <path class="fios-tras" fill="#2f1a15" opacity=".8" d="M222 359Q209 352 204 339Q207 353 220 361ZM232 348Q217 343 210 329Q216 344 231 350ZM240 340Q226 330 220 316Q225 332 238 342ZM248 332Q230 322 226 300Q228 323 247 335ZM256 325Q238 315 231 295Q236 316 255 328ZM269 315Q250 299 243 278Q248 301 266 318ZM278 308Q255 280 246 249Q252 281 275 310ZM287 300Q254 283 244 246Q252 284 285 304ZM301 291Q263 265 254 221Q260 267 298 295ZM312 285Q288 254 282 220Q285 256 309 288ZM324 279Q309 244 306 212Q306 245 320 280ZM332 274Q309 245 297 215Q306 246 329 277ZM345 268Q316 229 309 187Q313 230 341 271ZM358 263Q335 227 340 187Q332 228 355 265ZM368 260Q353 206 359 159Q350 207 364 261ZM381 256Q355 210 339 169Q352 211 377 258ZM393 252Q367 194 357 142Q364 195 389 254ZM404 249Q370 191 365 133Q367 192 400 251ZM419 246Q395 186 386 132Q392 187 415 248ZM430 246Q432 172 436 111Q429 171 426 245ZM443 244Q436 169 440 107Q433 169 438 244ZM455 242Q445 177 428 125Q442 177 450 243ZM467 242Q446 181 447 126Q443 181 463 243ZM484 242Q477 174 486 119Q474 174 479 242ZM495 243Q521 179 520 119Q518 178 491 242ZM508 244Q522 177 526 122Q519 177 504 243ZM517 245Q548 184 544 124Q545 184 513 243ZM534 247Q551 196 544 150Q547 196 530 246ZM548 250Q581 205 594 160Q579 204 545 248ZM560 252Q580 195 579 145Q576 195 555 250ZM571 255Q600 210 610 165Q597 208 567 253ZM584 258Q606 216 602 174Q603 216 580 256ZM593 262Q627 235 631 193Q624 234 590 259ZM608 267Q634 241 635 205Q632 239 605 264ZM619 271Q647 234 662 199Q644 233 615 268ZM630 275Q659 248 660 208Q656 246 627 272ZM638 280Q668 265 680 237Q666 263 636 276ZM653 287Q693 277 709 238Q691 275 652 283ZM661 290Q688 275 698 249Q685 273 659 286ZM675 297Q699 274 708 246Q696 272 672 294ZM686 304Q713 293 721 264Q710 291 684 300ZM696 311Q723 300 734 274Q721 297 694 307ZM710 320Q735 309 746 286Q733 307 709 316ZM718 326Q744 321 756 296Q743 319 718 322ZM724 330Q748 325 755 300Q746 323 724 326ZM735 338Q764 332 775 304Q762 330 735 335Z"/>
+    <g fill="#170d0c"><path d="M188 404L198 391L208 379L218 366L228 353L239 341L250 330L263 319L275 308L288 298L302 289L316 280L330 272L345 265L360 259L376 253L391 248L407 244L424 241L440 239L457 238L473 237L490 237L506 238L523 240L539 242L555 245L571 249L587 253L603 258L618 264L634 270L649 277L663 284L678 292L692 300L706 309L719 319L732 329L744 340L756 351L751 357L739 347L726 337L713 327L700 318L686 310L672 302L658 294L644 287L629 280L614 274L599 269L584 264L568 260L553 256L537 253L521 251L505 249L489 248L473 248L457 249L441 250L425 252L410 255L394 259L379 263L364 268L349 274L334 281L320 288L306 296L293 305L280 315L268 325L256 335L244 346L232 357L220 368L209 380L198 392L188 404Z"/><use href="#fios-frente"/></g>
+  </svg>
+  <fieldset class="estilos">
+    <legend class="fora">Estilos de mapeamento</legend>
+    <label><input class="fora" type="radio" name="estilo" value="boneca" checked><span class="linha"><svg viewBox="96 40 800 380" aria-hidden="true"><path d="M188 404L198 391L208 379L218 366L228 353L239 341L250 330L263 319L275 308L288 298L302 289L316 280L330 272L345 265L360 259L376 253L391 248L407 244L424 241L440 239L457 238L473 237L490 237L506 238L523 240L539 242L555 245L571 249L587 253L603 258L618 264L634 270L649 277L663 284L678 292L692 300L706 309L719 319L732 329L744 340L756 351L751 357L739 347L726 337L713 327L700 318L686 310L672 302L658 294L644 287L629 280L614 274L599 269L584 264L568 260L553 256L537 253L521 251L505 249L489 248L473 248L457 249L441 250L425 252L410 255L394 259L379 263L364 268L349 274L334 281L320 288L306 296L293 305L280 315L268 325L256 335L244 346L232 357L220 368L209 380L198 392L188 404ZM226 350q-24-6-35-31q1 33 29 47zM256 322q-32-15-45-49q3 41 37 64zM289 297q-45-30-60-80q4 56 49 94zM324 276q-46-47-54-108q-4 66 41 120zM362 261q-42-67-47-136q-7 73 32 144zM401 250q-34-85-43-161q-3 79 27 166zM441 244q-16-100-19-183q-9 84 2 185zM482 242q-5-105-8-191q-9 86-9 191zM522 246q26-98 23-183q-9 83-39 179zM561 255q50-76 49-158q-10 78-63 148zM599 266q50-59 49-131q-10 67-62 120zM636 282q51-40 58-101q-18 54-68 87zM670 300q51-23 63-77q-21 46-69 61zM704 321q48-14 61-65q-22 42-65 49zM735 345q47-3 67-52q-27 38-67 35z"/></svg><span><strong>Boneca</strong> <span>Abre e amplia o olhar.</span></span></span></label>
+    <label><input class="fora" type="radio" name="estilo" value="gatinho"><span class="linha"><svg viewBox="96 40 800 380" aria-hidden="true"><path d="M188 404L198 391L208 379L218 366L228 353L239 341L250 330L263 319L275 308L288 298L302 289L316 280L330 272L345 265L360 259L376 253L391 248L407 244L424 241L440 239L457 238L473 237L490 237L506 238L523 240L539 242L555 245L571 249L587 253L603 258L618 264L634 270L649 277L663 284L678 292L692 300L706 309L719 319L732 329L744 340L756 351L751 357L739 347L726 337L713 327L700 318L686 310L672 302L658 294L644 287L629 280L614 274L599 269L584 264L568 260L553 256L537 253L521 251L505 249L489 248L473 248L457 249L441 250L425 252L410 255L394 259L379 263L364 268L349 274L334 281L320 288L306 296L293 305L280 315L268 325L256 335L244 346L232 357L220 368L209 380L198 392L188 404ZM226 350q-18-4-27-21q0 25 21 37zM256 322q-23-10-33-33q0 31 25 48zM289 297q-31-19-42-52q1 39 31 66zM324 276q-29-28-36-65q-5 42 23 77zM362 261q-25-38-30-78q-7 43 15 86zM401 250q-20-47-28-89q-4 45 12 94zM441 244q-10-56-14-102q-8 47-3 104zM482 242q-4-63-8-114q-8 51-9 114zM522 246q17-67 13-126q-8 57-29 122zM561 255q42-65 41-135q-10 66-55 125zM599 266q55-65 55-145q-11 75-68 134zM636 282q75-57 89-145q-25 81-99 131zM670 300q95-40 124-140q-38 92-130 124zM704 321q109-28 145-142q-44 105-149 126zM735 345q112-3 166-117q-60 104-166 100z"/></svg><span><strong>Gatinho</strong> <span>Alonga e puxa o canto externo.</span></span></span></label>
+    <label><input class="fora" type="radio" name="estilo" value="esquilo"><span class="linha"><svg viewBox="96 40 800 380" aria-hidden="true"><path d="M188 404L198 391L208 379L218 366L228 353L239 341L250 330L263 319L275 308L288 298L302 289L316 280L330 272L345 265L360 259L376 253L391 248L407 244L424 241L440 239L457 238L473 237L490 237L506 238L523 240L539 242L555 245L571 249L587 253L603 258L618 264L634 270L649 277L663 284L678 292L692 300L706 309L719 319L732 329L744 340L756 351L751 357L739 347L726 337L713 327L700 318L686 310L672 302L658 294L644 287L629 280L614 274L599 269L584 264L568 260L553 256L537 253L521 251L505 249L489 248L473 248L457 249L441 250L425 252L410 255L394 259L379 263L364 268L349 274L334 281L320 288L306 296L293 305L280 315L268 325L256 335L244 346L232 357L220 368L209 380L198 392L188 404ZM226 350q-19-4-29-23q1 27 23 39zM256 322q-24-10-35-35q1 32 27 50zM289 297q-33-21-45-56q2 42 34 70zM324 276q-32-31-39-72q-4 46 26 84zM362 261q-29-44-34-90q-7 49 19 98zM401 250q-24-57-32-109q-4 54 16 114zM441 244q-12-72-16-132q-8 61-1 134zM482 242q-5-84-8-153q-9 69-9 153zM522 246q25-92 21-172q-8 78-37 168zM561 255q58-87 57-180q-11 89-71 170zM599 266q71-82 72-183q-12 96-85 172zM636 282q83-63 99-162q-26 92-109 148zM670 300q77-33 99-114q-31 73-105 98zM704 321q58-16 75-78q-25 53-79 62zM735 345q46-3 65-51q-26 37-65 34z"/></svg><span><strong>Esquilo</strong> <span>Levanta e ilumina o olhar.</span></span></span></label>
+    <label><input class="fora" type="radio" name="estilo" value="wispy"><span class="linha"><svg viewBox="96 40 800 380" aria-hidden="true"><path d="M188 404L198 391L208 379L218 366L228 353L239 341L250 330L263 319L275 308L288 298L302 289L316 280L330 272L345 265L360 259L376 253L391 248L407 244L424 241L440 239L457 238L473 237L490 237L506 238L523 240L539 242L555 245L571 249L587 253L603 258L618 264L634 270L649 277L663 284L678 292L692 300L706 309L719 319L732 329L744 340L756 351L751 357L739 347L726 337L713 327L700 318L686 310L672 302L658 294L644 287L629 280L614 274L599 269L584 264L568 260L553 256L537 253L521 251L505 249L489 248L473 248L457 249L441 250L425 252L410 255L394 259L379 263L364 268L349 274L334 281L320 288L306 296L293 305L280 315L268 325L256 335L244 346L232 357L220 368L209 380L198 392L188 404ZM226 350q-23-6-34-30q1 32 28 46zM256 322q-61-31-80-98q9 74 72 113zM289 297q-35-22-47-59q2 43 36 73zM324 276q-32-31-39-71q-4 45 26 83zM362 261q-48-77-53-157q-7 83 38 165zM401 250q-19-45-27-85q-4 43 11 90zM441 244q-9-49-14-90q-7 42-3 92zM482 242q-5-100-8-182q-9 82-9 182zM522 246q12-48 7-91q-7 40-23 87zM561 255q26-42 23-87q-8 41-37 77zM599 266q64-75 65-167q-12 87-78 156zM636 282q36-29 40-74q-14 38-50 60zM670 300q40-19 50-63q-18 36-56 47zM704 321q86-22 113-113q-36 82-117 97zM735 345q39-3 54-44q-22 30-54 27z"/></svg><span><strong>Wispy</strong> <span>Texturizado e moderno.</span></span></span></label>
+  </fieldset>
+</section>
+
+<!-- Higiene e segurança -->
+<section class="higiene" id="seguranca">
+  <div class="cab">
+    <h2>Higiene e segurança</h2>
+    <p class="sub chamada">Sua saúde em primeiro lugar</p>
+    <p class="sub">Um studio sério cuida do seu olho tanto quanto do resultado. Aqui é assim:</p>
+  </div>
+  <ul>
+    <li><h3>Materiais descartáveis por cliente</h3><p>Escovinhas, protetores e aplicadores novos a cada atendimento.</p></li>
+    <li><h3>Esterilização em autoclave</h3><p>Pinças esterilizadas de verdade, sem estufa.</p></li>
+    <li><h3>Ficha de anamnese</h3><p>Avaliação antes do procedimento, pra evitar alergias e reações.</p></li>
+    <li><h3>Ambiente higienizado</h3><p>Limpeza e álcool 70% entre cada cliente.</p></li>
+  </ul>
+</section>
+
+<!-- Como agendar -->
+<section class="agendar" id="como-agendar">
+  <h2>Como agendar</h2>
+  <p class="sub">Simples assim</p>
+  <ol>
+    <li><h3>Escolha</h3><p>Fale no WhatsApp, tire suas dúvidas e escolha o estilo perfeito pra você.</p></li>
+    <li><h3>Reserve</h3><p>Garanta seu horário com um sinal de 50% via Pix. O restante você paga no dia.</p></li>
+    <li><h3>Realce o olhar</h3><p>Chegue sem maquiagem nos olhos e saia com o olhar renovado.</p></li>
+  </ol>
+</section>
+
+<!-- Dúvidas -->
+<section class="duvidas" id="duvidas">
+  <div><h2>Dúvidas frequentes</h2><p class="sub">Antes de agendar</p></div>
+  <div class="lista">
+    <details open><summary>Como me preparo pro dia?</summary><p>Venha sem maquiagem nos olhos (principalmente rímel) e sem lente de contato. Se puder, lave o cabelo antes: depois é importante ficar 24h sem molhar a região dos olhos.</p></details>
+    <details><summary>De quanto em quanto tempo faço manutenção?</summary><p>O ideal é a cada 15 a 20 dias. Entre 21 e 24 dias há um valor de manutenção diferenciado. Depois de 25 dias, o indicado é remover e aplicar de novo.</p></details>
+    <details><summary>Preciso vir com quantos fios pra manutenção?</summary><p>Com pelo menos 50% dos fios ainda aplicados. Abaixo disso, cobra-se como aplicação nova, pelo tempo e material necessários.</p></details>
+    <details><summary>Existe alguma contraindicação?</summary><p>Sim: glaucoma, blefarite, alergias ou irritações ativas na região dos olhos. Gestantes só com liberação por escrito do obstetra. Na dúvida, me chama que a gente avalia juntas.</p></details>
+  </div>
+</section>
+
+</main>
+
+<!-- Fechamento: convite, horários e rodapé -->
+<svg class="palpebra palpebra--fina palpebra--abre" viewBox="0 0 390 104" aria-hidden="true"><path d="M0 -2H390V0Q195 80 0 0Z"/><path class="fios" d="M26.1 8.1Q16.1 34.6 -10.8 35.7Q20.0 34.6 32.5 8.1ZM49.7 15.8Q41.0 43.8 16.0 50.0Q44.8 43.8 56.1 15.8ZM73.4 22.3Q66.1 51.6 44.0 62.7Q69.9 51.6 79.8 22.3ZM97.1 27.6Q91.3 58.0 72.9 73.5Q95.1 58.0 103.5 27.6ZM120.8 31.7Q116.6 63.0 102.7 82.2Q120.5 63.0 127.2 31.7ZM144.4 34.6Q142.0 66.6 133.1 88.8Q145.9 66.6 150.8 34.6ZM168.1 36.4Q167.5 68.8 163.9 93.1Q171.4 68.8 174.5 36.4ZM191.8 37.0Q193.1 69.5 195.0 95.0Q196.9 69.5 198.2 37.0ZM215.5 36.4Q218.6 68.8 226.1 93.1Q222.5 68.8 221.9 36.4ZM239.2 34.6Q244.1 66.6 256.9 88.8Q248.0 66.6 245.6 34.6ZM262.8 31.7Q269.5 63.0 287.3 82.2Q273.4 63.0 269.2 31.7ZM286.5 27.6Q294.9 58.0 317.1 73.5Q298.7 58.0 292.9 27.6ZM310.2 22.3Q320.1 51.6 346.0 62.7Q323.9 51.6 316.6 22.3ZM333.9 15.8Q345.2 43.8 374.0 50.0Q349.0 43.8 340.3 15.8ZM357.6 8.1Q370.0 34.6 400.8 35.7Q373.9 34.6 363.9 8.1Z"/></svg>
+<svg class="palpebra palpebra--larga palpebra--abre" viewBox="0 0 1440 196" aria-hidden="true"><path d="M0 -2H1440V0Q720 168 0 0Z"/><path class="fios" d="M67.2 13.0Q50.7 53.8 6.9 52.3Q56.4 53.8 76.8 13.0ZM107.8 21.2Q92.0 63.3 49.1 65.6Q97.7 63.3 117.2 21.2ZM148.3 28.9Q133.3 72.2 91.8 78.2Q139.0 72.2 157.8 28.9ZM188.8 36.1Q174.7 80.4 134.8 90.2Q180.4 80.4 198.3 36.1ZM229.2 42.7Q216.2 88.1 178.2 101.5Q221.9 88.1 238.8 42.7ZM269.8 48.8Q257.7 95.2 222.0 112.1Q263.4 95.2 279.2 48.8ZM310.2 54.4Q299.3 101.6 266.1 121.9Q305.0 101.6 319.8 54.4ZM350.8 59.5Q341.0 107.5 310.6 130.9Q346.7 107.5 360.2 59.5ZM391.3 64.0Q382.7 112.7 355.3 139.1Q388.4 112.7 400.8 64.0ZM431.7 68.0Q424.4 117.4 400.3 146.5Q430.1 117.4 441.2 68.0ZM472.2 71.4Q466.1 121.4 445.5 153.0Q471.8 121.4 481.8 71.4ZM512.8 74.4Q507.9 124.8 490.9 158.7Q513.6 124.8 522.2 74.4ZM553.2 76.7Q549.7 127.6 536.5 163.4Q555.4 127.6 562.8 76.7ZM593.8 78.6Q591.6 129.7 582.3 167.2Q597.3 129.7 603.2 78.6ZM634.2 79.9Q633.4 131.3 628.1 170.1Q639.1 131.3 643.8 79.9ZM674.8 80.7Q675.3 132.2 674.0 172.0Q681.0 132.2 684.2 80.7ZM715.2 81.0Q717.1 132.5 720.0 173.0Q722.9 132.5 724.8 81.0ZM755.8 80.7Q759.0 132.2 766.0 172.0Q764.7 132.2 765.3 80.7ZM796.2 79.9Q800.9 131.3 811.9 170.1Q806.6 131.3 805.8 79.9ZM836.8 78.6Q842.7 129.7 857.7 167.2Q848.4 129.7 846.3 78.6ZM877.3 76.7Q884.6 127.6 903.5 163.4Q890.3 127.6 886.8 76.7ZM917.8 74.4Q926.4 124.8 949.1 158.7Q932.1 124.8 927.3 74.4ZM958.3 71.4Q968.2 121.4 994.5 153.0Q973.9 121.4 967.8 71.4ZM998.8 68.0Q1009.9 117.4 1039.7 146.5Q1015.6 117.4 1008.2 68.0ZM1039.3 64.0Q1051.6 112.7 1084.7 139.1Q1057.3 112.7 1048.8 64.0ZM1079.8 59.5Q1093.3 107.5 1129.4 130.9Q1099.0 107.5 1089.2 59.5ZM1120.3 54.4Q1135.0 101.6 1173.9 121.9Q1140.7 101.6 1129.8 54.4ZM1160.8 48.8Q1176.6 95.2 1218.0 112.1Q1182.3 95.2 1170.2 48.8ZM1201.2 42.7Q1218.1 88.1 1261.8 101.5Q1223.8 88.1 1210.8 42.7ZM1241.8 36.1Q1259.6 80.4 1305.2 90.2Q1265.3 80.4 1251.3 36.1ZM1282.2 28.9Q1301.0 72.2 1348.2 78.2Q1306.7 72.2 1291.8 28.9ZM1322.8 21.2Q1342.3 63.3 1390.9 65.6Q1348.0 63.3 1332.3 21.2ZM1363.2 13.0Q1383.6 53.8 1433.1 52.3Q1389.3 53.8 1372.8 13.0Z"/></svg>
+<footer class="fechamento">
+  <div class="convite">
+    <h2>Pronta pra renovar o olhar?</h2>
+    <p>Me chama no WhatsApp que eu te ajudo a escolher o estilo ideal.</p>
+    <a class="botao" data-local="final" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio%20%F0%9F%92%95" target="_blank" rel="noopener">Agendar no WhatsApp</a>
+  </div>
+  <div class="atendimento" id="atendimento">
+    <h3>Segunda a sábado</h3>
+    <p>com hora marcada</p>
+    <ul class="horas"><li>09:00</li><li>11:00</li><li>14:00</li><li>16:00</li><li>18:00</li></ul>
+    <p class="regiao">Taguatinga Sul, DF</p>
+    <p>Endereço completo enviado na confirmação.<br>Pix, cartão ou dinheiro. Remarcação com 24h de antecedência.</p>
+  </div>
+  <div class="rodape">
+    <p>Mandart Studio · by Amanda Lima</p>
+    <a class="link" href="https://www.instagram.com/mandartst.studio" target="_blank" rel="noopener">@mandartst.studio</a>
+    <p class="aviso">Este site usa cookies do Google Analytics para medir, de forma agregada, as visitas e os cliques. <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener">Saiba mais</a></p>
+  </div>
+</footer>
+
+<!-- Botão fixo do celular -->
+<aside class="barra barra--recolhida" aria-label="Agendamento"><a class="botao" data-local="barra_fixa" href="https://wa.me/5561984070694?text=Oi!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio%20%F0%9F%92%95" target="_blank" rel="noopener">Agendar no WhatsApp</a></aside>
+
+<script>
+  // O botão fixo aparece quando nenhum outro botão do WhatsApp está na tela
+  (() => {
+    const barra = document.querySelector('.barra'), naTela = new Set();
+    const vigia = new IntersectionObserver(mudancas => {
+      mudancas.forEach(m => m.isIntersecting ? naTela.add(m.target) : naTela.delete(m.target));
+      barra.classList.toggle('barra--recolhida', naTela.size > 0);
+    }, { threshold: .9 });
+    document.querySelectorAll('.botao').forEach(b => barra.contains(b) || vigia.observe(b));
+    // No fim da página, os cílios da pálpebra se abrem uma vez
+    if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+      const abre = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('fechada'); abre.unobserve(e.target); } }), { threshold: .55 });
+      document.querySelectorAll('.palpebra--abre').forEach(p => { p.classList.add('fechada'); abre.observe(p); });
+    }
+  })();
+
+  // Setas dos resultados: cada uma traz pro meio a foto cortada do lado dela. Tocar na própria foto faz o mesmo
+  (() => {
+    const tira = document.querySelector('.tira'), setas = document.querySelector('.setas');
+    if (!setas) return;
+    const [volta, avanca] = setas.children, fotos = [...tira.children], ultima = fotos[fotos.length - 1];
+    const vai = f => f && tira.scrollTo(f.offsetLeft - (tira.clientWidth - f.offsetWidth) / 2, 0); // só a tira anda, a página não pula
+    tira.addEventListener('click', e => vai(e.target.closest('li')));
+    volta.addEventListener('click', () => vai(fotos.filter(f => f.offsetLeft < tira.scrollLeft - 2).pop()));
+    avanca.addEventListener('click', () => vai(fotos.find(f => f.offsetLeft + f.offsetWidth > tira.scrollLeft + tira.clientWidth + 2)));
+    // Com a primeira ou a última foto inteira na tela, a seta daquele lado se fecha. Se o foco do teclado estava nela, passa pra outra
+    const pontas = new IntersectionObserver(es => es.forEach(e => {
+      const inteira = e.intersectionRatio >= .9, [seta, outra] = e.target === ultima ? [avanca, volta] : [volta, avanca];
+      if (inteira && document.activeElement === seta) outra.focus();
+      seta.classList.toggle('fechada', inteira);
+    }), { root: tira, threshold: .9 });
+    pontas.observe(fotos[0]);
+    pontas.observe(ultima);
+    // Com mais de meia tira à vista, acima do botão fixo, carrega todas as fotos, pra próxima nunca aparecer vazia.
+    // Quando a página para ali, faz o convite, uma vez só. Quem já deslizou não precisa dele
+    let pausa;
+    const espera = () => { clearTimeout(pausa); pausa = setTimeout(convida, 200); };
+    const convida = () => { chega.disconnect(); removeEventListener('scroll', espera); if (tira.scrollLeft < 2) tira.classList.add('espia'); };
+    const chega = new IntersectionObserver(es => {
+      clearTimeout(pausa);
+      removeEventListener('scroll', espera);
+      if (es.pop().intersectionRatio < .9) return;
+      fotos.forEach(f => f.firstElementChild.loading = 'eager');
+      addEventListener('scroll', espera, { passive: true });
+      espera();
+    }, { rootMargin: '100px 0px -200px', threshold: .9 });
+    chega.observe(avanca);
+    setas.hidden = false;
+  })();
+
+  // Olho do visagismo: os cílios crescem e mudam conforme o estilo escolhido.
+  // t vai de 0 (canto interno) a 1 (canto externo). Cada fio guarda o próprio jeito e só o comprimento muda.
+  (() => {
+    const palco = document.querySelector('.olho');
+    if (!palco) return;
+    const CURVAS = [[188,404,214,372,246,336,290,304],[290,304,344,266,410,246,476,246],[476,246,584,246,684,296,752,356]];
+    const lerp = (a, b, f) => a + (b - a) * f, g2r = Math.PI / 180;
+    const por = (t, xs, ys) => { for (let i = 1; i < xs.length; i++) if (t <= xs[i]) { let f = (t - xs[i-1]) / (xs[i] - xs[i-1]); f = f * f * (3 - 2 * f); return lerp(ys[i-1], ys[i], f); } return ys.at(-1); };
+    const sino = (t, c, e, d) => Math.exp(-(((t - c) / (t < c ? e : d)) ** 2));
+
+    // pálpebra em pontos, para andar por ela em distâncias iguais
+    const P = [], D = [0];
+    for (const c of CURVAS) for (let k = 0; k < 120; k++) { const t = k / 120, u = 1 - t, b = i => u*u*u*c[i] + 3*u*u*t*c[i+2] + 3*u*t*t*c[i+4] + t*t*t*c[i+6]; P.push([b(0), b(1)]); }
+    P.push([752, 356]);
+    for (let i = 1; i < P.length; i++) D.push(D[i-1] + Math.hypot(P[i][0] - P[i-1][0], P[i][1] - P[i-1][1]));
+    const em = t => { t = Math.min(.999, Math.max(.001, t)) * D.at(-1); let i = 1; while (D[i] < t) i++; const f = (t - D[i-1]) / (D[i] - D[i-1]); return [lerp(P[i-1][0], P[i][0], f), lerp(P[i-1][1], P[i][1], f)]; };
+    const raiz = t => { const [x, y] = em(t), [a, b] = em(t - .004), [c, d] = em(t + .004), m = Math.hypot(c - a, d - b); return [x + (d - b) / m * 4, y - (c - a) / m * 4]; };
+
+    const ANG = t => por(t, [0,.16,.36,.5,.68,.86,1], [-46,-36,-15,-1,22,45,60]);
+    const CUR = t => por(t, [0,.25,.48,.7,1], [-34,-20,-4,18,34]);
+    const canto = t => por(t, [0,.09,.24], [.42,.5,1]);
+    const COMP = {
+      boneca: t => 72 + 108 * sino(t, .53, .27, .23),
+      gatinho: t => 58 + 136 * Math.max(0, Math.min(1, (t - .02) / .9)) ** 1.75 * (t < .93 ? 1 : 1 - (t - .93) * 1.6),
+      esquilo: t => 60 + 124 * sino(t, .735, .34, .15),
+      wispy: t => 62 + 34 * Math.sin(Math.PI * Math.min(1, t * .96 + .02))
+    };
+    const ESPIGA = t => por(t, [0,.3,.6,.85,1], [88,158,176,158,118]);
+
+    // sorteio com semente: o desenho sai igual em todo aparelho
+    let s = 11; const R = (a, b) => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return lerp(a, b, ((t ^ t >>> 14) >>> 0) / 4294967296); };
+    const fios = [];
+    for (let i = 0; i < 46; i++) { const t = .075 + .9 * (i + .5) / 46 + R(-.006, .006); fios.push({ t, atras: 1, l: R(.55, .8), a: R(-11, 11), c: R(-9, 9), w: 4.4 }); }
+    for (let i = 0; i < 30; i++) { const t = .078 + .897 * i / 29 + R(-.004, .004), b = R(-2.5, 2.5), ab = R(4.6, 7.2);
+      for (const d of [-1, 0, 1]) fios.push({ t: t + d * .0035, l: (1 - .05 * Math.abs(d)) * R(.94, 1.03), a: b + d * ab + R(-1.5, 1.5), c: -d * 7 + R(-5, 5) + (Math.abs(t - .5) < .12 ? (R(0, 1) < .5 ? -7 : 7) : 0), w: 6.4 }); }
+    [.105,.2,.3,.4,.5,.605,.71,.81,.905].forEach((t0, j) => { const h = j % 2 ? 1 : .92;
+      for (const d of [-1, 0, 1]) fios.push({ t: t0 + d * .0065, l: R(.88, 1), a: d * 5 + R(-2, 2), c: -d * 6, w: 6.6, ponta: [t0, h, d] });
+      for (const d of [-1, 1]) fios.push({ t: t0 + d * .019, l: R(.86, 1), a: -d * 3, c: -d * 6, w: 6, meia: [t0, R(.66, .74)] }); });
+    for (const f of fios) f.r = raiz(f.t);
+
+    const forma = (f, e) => {
+      let [x, y] = f.r, a, c = CUR(f.t) * (f.atras ? .8 : por(f.t, [0,.2], [.55,1])) + f.c, L, px, py;
+      if (e === 'wispy' && f.ponta) { const [t0, h, d] = f.ponta, o = raiz(t0), g = ANG(t0) * g2r, H = ESPIGA(t0) * h; px = o[0] + H * Math.sin(g) + d * 2.5; py = o[1] - H * Math.cos(g) + Math.abs(d) * 7; c = CUR(t0) * .75 - d * 3; }
+      else { L = e === 'wispy' && f.meia ? ESPIGA(f.meia[0]) * f.meia[1] : COMP[e](f.t) * f.l; L *= canto(f.t) * (f.t > .9 && e !== 'gatinho' ? lerp(1, .86, (f.t - .9) / .1) : 1); a = (ANG(f.t) + f.a) * g2r; px = x + L * Math.sin(a); py = y - L * Math.cos(a); }
+      L = Math.hypot(px - x, py - y); a = Math.atan2(px - x, y - py) + c * g2r;
+      return [x + L * .55 * Math.sin(a), y - L * .55 * Math.cos(a), px, py];
+    };
+    const traco = (f, [cx, cy, px, py]) => {
+      const [x, y] = f.r, w = f.w / 2 * (f.t < .22 ? por(f.t, [0,.09,.22], [.5,.55,1]) : f.t > .9 ? .85 : 1);
+      let m = Math.hypot(cx - x, cy - y), nx = -(cy - y) / m * w, ny = (cx - x) / m * w, k = Math.hypot(px - x, py - y), qx = -(py - y) / k * w * .72, qy = (px - x) / k * w * .72, n = v => v.toFixed(1);
+      return `M${n(x+nx)} ${n(y+ny)}Q${n(cx+qx)} ${n(cy+qy)} ${n(px)} ${n(py)}Q${n(cx-qx)} ${n(cy-qy)} ${n(x-nx)} ${n(y-ny)}Z`;
+    };
+    const tras = palco.querySelector('.fios-tras'), frente = palco.querySelector('#fios-frente');
+    const pinta = g => { let a = '', b = ''; fios.forEach((f, i) => { const d = traco(f, g[i]); f.atras ? a += d : b += d; }); tras.setAttribute('d', a); frente.setAttribute('d', b); };
+
+    let agora = fios.map(f => forma(f, 'boneca')), quadro = 0;
+    const muda = e => {
+      const de = agora, para = fios.map(f => forma(f, e));
+      cancelAnimationFrame(quadro);
+      if (matchMedia('(prefers-reduced-motion:reduce)').matches) return pinta(agora = para);
+      const t0 = performance.now();
+      (function passo(h) { // a mudança corre do canto interno para o externo
+        const p = Math.max(0, h - t0) / 620;
+        agora = fios.map((f, i) => { const q = Math.min(1, Math.max(0, p * 1.45 - f.t * .45)), z = 1 - (1 - q) ** 3; return de[i].map((v, k) => lerp(v, para[i][k], z)); });
+        pinta(agora);
+        if (p < 1) quadro = requestAnimationFrame(passo); else { agora = para; pinta(agora); }
+      })(t0);
+    };
+    document.querySelectorAll('.estilos input').forEach(i => { i.addEventListener('change', () => muda(i.value)); if (i.checked && i.value !== 'boneca') pinta(agora = fios.map(f => forma(f, i.value))); });
+    palco.pintarBase = () => pinta(agora); // usado para gerar o desenho inicial que vai no HTML
+  })();
+</script>
 <script>
   // Registra no Google Analytics cada clique nos botões do WhatsApp (evento clique_whatsapp).
   document.querySelectorAll('a[href*="wa.me/"]').forEach(function (link) {
