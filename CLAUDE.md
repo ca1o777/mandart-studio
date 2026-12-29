@@ -19,6 +19,7 @@ Fale com o Caio em português do Brasil.
 | `images/hero.jpg` | Retrato da Amanda, na abertura |
 | `images/resultado-*.jpg` | Resultados de clientes |
 | `images/olho.webp` | Base do olho interativo do visagismo; os cílios são desenhados pelo JavaScript |
+| `fonts/` | Letras do site, com a licença de cada uma. São os arquivos do Google Fonts, guardados aqui para a página não esperar por ele |
 | `compartilhar.jpg` | Imagem que aparece quando alguém envia o link (1200 × 630) |
 | `ig/index.html` | Atalho da bio do Instagram. Não ponha o Google Analytics aqui, senão a visita conta duas vezes |
 
